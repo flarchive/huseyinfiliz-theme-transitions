@@ -2,13 +2,14 @@
 
 > **Read-only archive of released versions of huseyinfiliz/theme-transitions.** Not for installation: use [Packagist](https://packagist.org/packages/huseyinfiliz/theme-transitions) or the [upstream repository](https://github.com/huseyinfiliz/theme-transitions).
 
-**0** versions archived · Latest: [`2.1.1`](https://github.com/flarchive/huseyinfiliz-theme-transitions/tree/archive/v2.1.1) · License: `MIT` · Flarum: `^2.1`
+**2** versions archived · Latest: [`2.1.1`](https://github.com/flarchive/huseyinfiliz-theme-transitions/tree/archive/v2.1.1) · License: `MIT` · Flarum: `^2.1`
 
 ## Archived Versions
 
 | Version | Released | Flarum | Source |
 |---|---|---|---|
-| — | — | — | — |
+| `1.0` | 2026-11-24 | `^2.0` | [Browse](https://github.com/flarchive/huseyinfiliz-theme-transitions/tree/archive/v1.0) |
+| `2.1.1` | 2026-12-30 | `^2.1` | [Browse](https://github.com/flarchive/huseyinfiliz-theme-transitions/tree/archive/v2.1.1) |
 
 Catalog entry: [packages/huseyinfiliz-theme-transitions.json](https://github.com/flarchive/archive-index/blob/main/packages/huseyinfiliz-theme-transitions.json)
 
